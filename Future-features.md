@@ -9,6 +9,7 @@
 
 ## Hashes
 - Vector hashes
+- FNV-1 hash
 
 ## Color conversion
 - HCL and CMY colour spaces
