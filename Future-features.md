@@ -1,20 +1,20 @@
-#Future features
-##Vectors
+# Future features
+## Vectors
 - Rotation functions (e.g. quaternion rotations)
 
-##Random numbers
+## Random numbers
 - Linear congruential generator (LCG)
 - Permuted congruential generator (PCG)
 - xorshift*
 
-##Hashes
+## Hashes
 - Vector hashes
 
-##Color conversion
+## Color conversion
 - HCL and CMY colour spaces
 
-##Standard module
+## Standard module
 - Update nCr
 
-##New modules
+## New modules
 - Matrices
