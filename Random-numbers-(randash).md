@@ -1,12 +1,13 @@
-## Randomness (randash)
-MathicallJS's randash module allows pseudorandom number generation. **These algorithms are not cryptographically secure**. Pseudorandom numbers are designed to appear random, while being producible computationally. They are reproducible if the same seed is given.
+## Randomness (rand)
+The MathicallJS rand module allows pseudorandom number generation. **These algorithms are not cryptographically secure**. Pseudorandom numbers are designed to appear random, while being reproducible computationally if the same seed is given.
+You can view the WIP page to see future additions.
 
 ### Multiplicative congruential generator - MCG(_seed_)
-MCG(_seed_) returns a pseudorandom number generator, seeded with _seed_, an integer from 1 to 214748364. Seeding with 0 will result in a sequence of all 0s. Each call of the returned function gives the next number in the pseudorandom number sequence. These random numbers are uniform (i.e each is equally likely) and in the range 0 - 1.
+MCG(_seed_) returns a pseudorandom number generator, seeded with _seed_, an integer from 1 to 214748364. Each call of the returned function gives the next number in the pseudorandom number sequence. The output is uniformly distributed in the range [0, 1].
 
 Usage
 ```javascript
-const getRandom = randash.MCG(786501);
+const getRandom = MATHICALL.rand.MCG(786501);
 getRandom(); //A random number
 getRandom(); //A different random number
 ```
@@ -16,21 +17,18 @@ iMCG(_seed_) returns a pseudorandom number generator similar to that returned by
 
 Usage
 ```javascript
-const getIndexedRandom = randash.iMCG(786501);
+const getIndexedRandom = rand.iMCG(786501);
 getIndexedRandom(12); //The 12th pseudorandom number in the sequence
 getIndexedRandom(58091); //The 58091th pseudorandom number in the sequence
 getIndexedRandom(12); //The 12th pseudorandom number in the sequence again
 getIndexedRandom(); //Error: missing argument
 ```
 
-### _2D_ indexed multiplicative congruential generator - iMCG2D(_seed_)
-iMCG2D(_seed_) functions identically to iMCG(_seed_), however the returned function takes two integer arguments instead of one. This is useful for generating reproducible random numbers over a 2D grid. 
+### Inbuilt crypto functions - cryptoUint32
+cryptoUint32(_n_) returns a Uint32Array containing n integers from the platform's inbuilt cryptographic random number generator - window.crypto or window.msCrypto, depending on platform. 
 
 Usage
 ```javascript
-const get2DIndexedRandom = randash.iMCG2D(786501);
-get2DIndexedRandom(1, 3); //The random number assigned to coordinate (1, 3)
-get2DIndexedRandom(58091, 999); //The random number assigned to coordinate (58091, 999)
-get2DIndexedRandom(3, 1); //The random number assigned to coordinate (3, 1). Different to (1, 3)
-get2DIndexedRandom(4); //Error: missing argument
+console.log(rand.cryptoUint32(4));
+//[190239, 1539581409, 909185981, 4001899432] //Example output
 ```
