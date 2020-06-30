@@ -1,4 +1,4 @@
-## Random noise functions
+## Random noise
 MathicallJS currently provides two types of 'coherent noise' - a way of producing smooth random numbers so that coordinates close to one another produce similar values.
 
 ### Perlin Noise
