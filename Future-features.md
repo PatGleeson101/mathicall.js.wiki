@@ -17,5 +17,8 @@
 ## Standard module
 - Update nCr
 
+## Noise
+- OpenSimplex noise in 2, 3 and n dimensions
+
 ## New modules
 - Matrices
