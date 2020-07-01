@@ -14,7 +14,7 @@ const perlin = MATHICALL.noise.Perlin2();
 perlin.value(1.5, 1.5); //Example return value: 0.7899
 ```
 ### .grid(xMin, yMin, xCount, yCount, xStep, yStep, amplitude = 1)
-.grid is an optimised method for efficiently generating a rectangular grid of 2D Perlin noise. Returns a Float32Array of noise values ordered by row.\
+.grid is an optimised method for efficiently generating a rectangular grid of 2D Perlin noise. This is approximately 5x faster than calling .value for each point in a grid. .grid Returns a Float32Array of noise values ordered by row.\
 Parameters:\
 xMin: the starting x-coordinate\
 yMin: the starting y-coordinate\
