@@ -5,7 +5,7 @@
 [Key information](#key-information)<br/>
 [Perlin noise](#perlin-noise)<br/>
 
-##Key information
+## Key information
 - Noise functions output in the range [0, 1].
 
 ## Perlin noise
