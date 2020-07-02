@@ -1,39 +1,48 @@
 # Planned features
-## Vectors
+> Several new features are planned for MathicallJS!
+
+#### Contents
+[Existing Modules](#existing-modules)<br/>
+[New modules](#new-modules)<br/>
+[Other features](#other-features)<br/>
+
+## Existing modules
+### Vectors
 - Quaternion rotations
 - Euler angles
 - Polar form
+- Optional vector class
 
-## Random numbers
+### Random numbers
 - Linear congruential generator (LCG)
 - Permuted congruential generator (PCG)
 - xorshift*
 - Non-uniform distributions (e.g. normal distribution using ziggurat algorithm)
 - Sphere sampling
 
-## Hashes
+### Hashing
 - Vector hashing
 - FNV-1 hash
 
-## Color conversion
+### Color conversion
 - Add support for HCL and CMY colour spaces
 
-## Standard module
+### Standard module
 - Implement n choose r (nCr)
 
-## Noise
+### Noise generation
 - Perlin noise in 3 and n dimensions (2 dimensions implemented)
 - OpenSimplex noise in 2, 3 and n dimensions
 - Worley noise in 2, 3 and n dimensions
 
 ## New modules
-- Matrices, including:
-  - multiplication
-  - row reduction
-  - compatibility with vec module
+- Matrices
+    - multiplication
+    - row reduction
+    - compatibility with `vec` module
 - Interpolation
 - Complex numbers
 - Maths parser
 
-## General features
+## Other features
 - Support for web workers
