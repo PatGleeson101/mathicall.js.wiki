@@ -36,7 +36,7 @@ Working on it!<br/><br/>
 >.iMCG(seed)
 >```
 ###### Output
-Type: **Object** | A function that returns a random number at a specific index in the sequence.
+Type: **Function** | A function that returns a random number at a specific index in the sequence.
 ###### Input
 `seed` | The seed for the iMCG. A number from 1 to 214748364.
 ###### Example
