@@ -1,5 +1,4 @@
-# Vectors
-> The `vec` module provides common vector operations.
+The `vec` module provides common vector operations.
 
 #### Contents
 [Conventions](#conventions)\
