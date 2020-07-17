@@ -20,29 +20,35 @@
 - Non-uniform distributions (e.g. normal distribution using ziggurat algorithm)
 - Sphere sampling
 
-### Hashing
-- Vector hashing
-- FNV-1 hash
-
-### Color conversion
-- Add support for HCL and CMY colour spaces
-
-### Standard module
-- Implement n choose r (nCr)
-
 ### Noise generation
 - Perlin noise in 3 and n dimensions (2 dimensions implemented)
 - OpenSimplex noise in 2, 3 and n dimensions
 - Worley noise in 2, 3 and n dimensions
 
+### Matrices
+- Row reduction
+- Determinant
+- Inversion
+
+### Integers
+- Prime number generation
+- Primality checking
+- Prime factorisation
+- Smart overflow checking in `choose` and `permute` functions to quickly return `Number.MAX_VALUE` when overflow will occur.
+
+### Sets and arrays
+- Set intersection, disjunction, and union
+- Array sorting
+- Median
+- Mode
+
 ## New modules
-- Matrices
-    - multiplication
-    - row reduction
-    - compatibility with `vec` module
 - Interpolation
 - Complex numbers
 - Maths parser
+- Statistics
 
 ## Other features
 - Support for web workers
+- Errors, warnings and debug mode
+- Optimisation of constants used in functions

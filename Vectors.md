@@ -15,6 +15,7 @@
 [Fractional component](#fractional-component)
 
 ## Key information
+- Dependencies: `std`
 - Vectors are represented as arrays, for example: [13, -12, 17.5]
 - Operations never modify the original array(s)
 - Angles are in radians
@@ -37,8 +38,9 @@ Type: **Number** | The dot product of vectors `vec1` and `vec2`
 ```javascript
 let product = vec.dot([3, 4], [1.5, 2.5]); //14.5
 ```
-###### Unexpected behaviour
-Working on it!<br/><br/>
+###### Behaviour
+See [Key information](#key-information) for general behaviour.
+<br/><br/>
 
 
 ### Cross product
@@ -54,8 +56,9 @@ Type: **Array** | The cross product of vectors `vec1` and `vec2`
 ```javascript
 let product = vec.cross3([12.5, 6, -4],[-1, -1.5, 3]); //[12, -33.5, -12.75]
 ```
-###### Unexpected behaviour
-Working on it!<br/><br/>
+###### Behaviour
+See [Key information](#key-information) for general behaviour.
+<br/><br/>
 
 
 ### Scalar multiplication
@@ -74,8 +77,9 @@ Type: **Array** | `vec` scaled by factor `k`
 ```javascript
 let scaled = vec.smult([6.4, 10, 5, -4], 2.5); //[16, 25, 12.5, -10]
 ```
-###### Unexpected behaviour
-Working on it!<br/><br/>
+###### Behaviour
+See [Key information](#key-information) for general behaviour.
+<br/><br/>
 
 
 ### Summation
@@ -94,8 +98,9 @@ Type: **Array** | The sum of `vec1`, `vec2`, `vec3`...
 let resultant = vec.sum([10,2,6,7], [9.5,10.5,2,4], [-8, 12, 3.5, 2]);
 //[11.5, 24, 20, 13]
 ```
-###### Unexpected behaviour
-Working on it!<br/><br/>
+###### Behaviour
+See [Key information](#key-information) for general behaviour.
+<br/><br/>
 
 
 ### Addition
@@ -114,8 +119,9 @@ Type: **Array** | The sum of `vec1` and `vec2`
 ```javascript
 let result = vec.add([1, 2, 3, 4], [-2, 1, 4, 5.5]); //[-1, 3, 7, 9.5]
 ```
-###### Unexpected behaviour
-Working on it!<br/><br/>
+###### Behaviour
+See [Key information](#key-information) for general behaviour.
+<br/><br/>
 
 
 ### Subtraction
@@ -134,8 +140,9 @@ Type: **Array** | `vec1` minus `vec2`
 ```javascript
 let result = vec.sub([2, 3], [1, 7.5]); //[1, -4.5]
 ```
-###### Unexpected behaviour
-Working on it!<br/><br/>
+###### Behaviour
+See [Key information](#key-information) for general behaviour.
+<br/><br/>
 
 
 ### Magnitude
@@ -153,8 +160,9 @@ Type: **Number** | The magnitude of `vec`
 ```javascript
 let size = vec.mag([3, 4]); //5
 ```
-###### Unexpected behaviour
-Working on it!<br/><br/>
+###### Behaviour
+See [Key information](#key-information) for general behaviour.
+<br/><br/>
 
 
 >```javascript
@@ -172,8 +180,9 @@ Type: **Array** | `vec` scaled to have magnitude `m`
 ```javascript
 let vecOfLength10 = vec.toMag([3, 4], 10); //[6, 8]
 ```
-###### Unexpected behaviour
-Working on it!<br/><br/>
+###### Behaviour
+See [Key information](#key-information) for general behaviour.
+<br/><br/>
 
 
 >```javascript
@@ -187,8 +196,9 @@ Type: **Array** | `vec` scaled to have magnitude 1.
 ```javascript
 let unitVector = vec.normalized([3, 4]); //[0.6, 0.8]
 ```
-###### Unexpected behaviour
-Working on it!<br/><br/>
+###### Behaviour
+See [Key information](#key-information) for general behaviour.
+<br/><br/>
 
 
 ### Angles
@@ -204,8 +214,9 @@ Type: **Number** | The angle in radians between `vec1` and `vec2`
 ```javascript
 let angle = vec.innerAngle([0, 1], [1, 0]); //1.5707...
 ```
-###### Unexpected behaviour
-Working on it!<br/><br/>
+###### Behaviour
+See [Key information](#key-information) for general behaviour.
+<br/><br/>
 
 ### Fractional component
 >```javascript
@@ -223,5 +234,6 @@ Type: **Array** | A new vector containing just the fractional part of each compo
 let fractionalPart = vec.fract([10.70, 9, -38.012, 73.99]);
 //[0.70, 0, -0.012, 0.99]
 ```
-###### Unexpected behaviour
-Working on it!<br/><br/>
+###### Behaviour
+See [Key information](#key-information) for general behaviour.
+<br/><br/>

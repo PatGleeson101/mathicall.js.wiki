@@ -1,15 +1,17 @@
 # Noise generation
-> The `noise` module provides coherent (smooth) noise generation. Currently only 2D Perlin noise is supported.
+> The `noise` module provides coherent (smooth) noise generation.
 
+**This module page is a work-in-progress**
 #### Contents
 [Key information](#key-information)<br/>
 [Perlin noise](#perlin-noise)<br/>
 
 ## Key information
+- Dependencies: `std`, `vec`, `rand`
 - Noise functions output in the range [0, 1].
+- 2D Perlin noise is the only noise function currently supported.
 
 ## Perlin noise
-2D Perlin noise is currently the only implementation of noise.
 
 ### 2D Perlin noise
 2D Perlin noise can be generated using an instance of `Perlin2`.
@@ -30,8 +32,9 @@ Type: **Number** | The noise value at specified coordinates (`x`, `y`)
 ```javascript
 let noiseValue = perlin.value(1.5, 1.5); //Example return value: 0.7899
 ```
-###### Unexpected behaviour
-Working on it!<br/><br/>
+###### Behaviour
+See [Key information](#key-information) for general behaviour.
+<br/><br/>
 
 
 >```javascript
@@ -54,8 +57,9 @@ Type: **Float32Array** | An array of noise values ordered by row.
 let noiseValues = perlin.grid(1.5, 1.5, 100, 100, 0.05, 0.05, 255);
 //[103.7, 103.8, 104.0,...] //Result has 10000 values ranging from 0 to 255
 ```
-###### Unexpected behaviour
-Working on it!<br/><br/>
+###### Behaviour
+See [Key information](#key-information) for general behaviour.
+<br/><br/>
 
 
 #### Properties
@@ -63,4 +67,4 @@ Working on it!<br/><br/>
 >.dimension
 >```
 ###### Output
-Type: **Number** | 2
+(**Number**) 2
