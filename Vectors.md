@@ -1,6 +1,7 @@
 # Vectors
 > The `vec` module provides common vector operations.
 
+**This wiki page is out of date. You may need to look inside the `vec.js` file.**
 #### Contents
 [Key information](#key-information)<br/>
 [Features](#features)<br/>
