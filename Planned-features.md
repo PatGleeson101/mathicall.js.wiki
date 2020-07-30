@@ -34,7 +34,7 @@
 - Prime number generation
 - Primality checking
 - Prime factorisation
-- Smart overflow checking in `choose` and `permute` functions to quickly return `Number.MAX_VALUE` when overflow will occur.
+- Smart overflow checking in `choose` and `permute` functions to quickly return `Number.MAX_VALUE` when overflow will occur
 
 ### Sets and arrays
 - Set intersection, disjunction, and union
@@ -50,5 +50,5 @@
 
 ## Other features
 - Support for web workers
-- Errors, warnings and debug mode
-- Optimisation of constants used in functions
+- Errors, warnings and debugging
+- Optimisation of internally-used constants to increase speed

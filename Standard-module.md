@@ -1,60 +1,54 @@
 # Standard module
 > The `std` module provides basic maths functions.
 
+[Key information]: #key-information
+
 #### Contents
-[Key information](#key-information)<br/>
-[Functions](#functions)<br/>
-[Min](#min)<br/>
-[Max](#max)<br/>
-[Lerp](#lerp)<br/>
-[Mod](#mod)<br/>
-[Fract](#fract)<br/>
+[Key information]
+
+- [Min](#min)
+- [Max](#max)
+- [Lerp](#lerp)
+- [Mod](#mod)
+- [Fract](#fract)
 
 ## Key information
 - No dependencies
-- Behaviour is undefined for non-numeric inputs
+- Behaviour is undefined for non-**Number** inputs
 
 ## Functions
 ### Min
 >```javascript
 >.min(x, y)
 >```
-
-This is faster than the inbuilt Math.min() function.
 ###### Output
-(**Number**) | The lower value of `x` and `y`
+(**Number**) The lower value of `x` and `y`.
 ###### Input
-(**Number**) `x` | A number<br>
-(**Number**) `y` | A number<br>
-
+(**Number**) `x`, `y` | A number.
 ###### Example
 ```javascript
 let smallest = std.min(-1, 3.5); //-1
 ```
 ###### Behaviour
-See [Key information](#key-information) for general behaviour.
-<br/><br/>
+Faster than the inbuilt `Math.min()`.<br/>
+See [Key information] for general behaviour.
 
 
 ### Max
 >```javascript
 >.max(x, y)
 >```
-
-This is faster than the inbuilt Math.max() function.
 ###### Output
-(**Number**) | The higher value of `x` and `y`
+(**Number**) The higher value of `x` and `y`.
 ###### Input
-(**Number**) `x` | A number<br>
-(**Number**) `y` | A number<br>
-
+(**Number**) `x`, `y` | A number.
 ###### Example
 ```javascript
 let biggest = std.max(-1, 3.5); //3.5
 ```
 ###### Behaviour
-See [Key information](#key-information) for general behaviour.
-<br/><br/>
+Faster than the inbuilt `Math.max()`.<br/>
+See [Key information] for general behaviour.
 
 
 ### Lerp
@@ -62,19 +56,17 @@ See [Key information](#key-information) for general behaviour.
 >.lerp(x, y, r)
 >```
 ###### Output
-(**Number**) | A value linearly interpolated between `x` and `y` by ratio `r`.
+(**Number**) A value linearly interpolated between `x` and `y` by ratio `r`.
 ###### Input
-(**Number**) `x` | A number<br>
-(**Number**) `y` | A number<br>
-`r` | **Number** | The ratio by which to interpolate<br/>
-
+(**Number**) `x` | The start value.<br/>
+(**Number**) `y` | The end value.<br/>
+(**Number**) `r` | The ratio by which to interpolate.
 ###### Example
 ```javascript
 let partway = std.lerp(7, 9, 0.2); //7.4
 ```
 ###### Behaviour
-See [Key information](#key-information) for general behaviour.
-<br/><br/>
+See [Key information] for general behaviour.
 
 
 ### Mod
@@ -82,18 +74,16 @@ See [Key information](#key-information) for general behaviour.
 >.mod(x, m)
 >```
 ###### Output
-(**Number**) | The difference between `x` and the largest multiple of `m` smaller than `x`.
+(**Number**) The difference between `x` and the largest multiple of `m` smaller than `x`.
 ###### Input
-(**Number**) `x` | A number<br/>
-(**Number**) `m` | The modulus<br/>
-
+(**Number**) `x` | A number.<br/>
+(**Number**) `m` | The modulus.
 ###### Example
 ```javascript
 let remainder = std.mod(33, 7); //5
 ```
 ###### Behaviour
-See [Key information](#key-information) for general behaviour.
-<br/><br/>
+See [Key information] for general behaviour.
 
 
 ### Fract
@@ -101,15 +91,13 @@ See [Key information](#key-information) for general behaviour.
 >.fract(x)
 >```
 ###### Output
-(**Number**) | The fractional part of `x`.
+(**Number**) The fractional part of `x`.
 ###### Input
-(**Number**) `x` | A number.<br/>
-
+(**Number**) `x` | A number.
 ###### Example
 ```javascript
 let frationalPart = std.fract(3.041); //0.041
 let otherFractionalPart = std.fract(-7.3); //-0.3
 ```
 ###### Behaviour
-See [Key information](#key-information) for general behaviour.
-<br/><br/>
+See [Key information] for general behaviour.

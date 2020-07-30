@@ -1,18 +1,20 @@
 # Welcome to the MathicallJS wiki!
 > MathicallJS is a javascript maths library designed to provide a **simple API** and **fast performance**.
 
+[LICENSE]: https://github.com/PatGleeson101/MathicallJS/blob/master/LICENSE
+
 #### Contents
 [Getting started](#getting-started)<br/>
 [Key information](#key-information)<br/>
 [Features](#features)<br/>
-[Licence](#licence)<br/>
+[License](#license)<br/>
 [Contributing](#contributing)<br/>
 [Examples](#examples)
 
 ## Getting started
 
 ### Including `mathicall.js` (recommended)
-The simplest way to get started with MathicallJS is to download ```mathicall.js``` and run it in your html page:
+The simplest way to get started with MathicallJS is to download `mathicall.js` and run it in your html page:
 ```html
 <script src="path/to/mathicall.js"></script>
 ```
@@ -30,27 +32,43 @@ const fract = std.fract;
 fract(1.577) //0.577
 ```
 
-### Choosing modules (alternative)
-Loading the entire MathicallJS library can be avoided by including only select modules. These can be loaded in the same way as [loading `mathicall.js`](#including-`mathicall.js`-(recommended)). If a module is dependent upon other MathicallJS modules, these modules must be loaded first in the same way. A module's dependencies can be found on its wiki page, or at the top of its `.js` file.
+### Selecting modules (alternative)
+Including the entire MathicallJS library can be avoided by loading only select modules:
+```html
+<script src="path/to/selectedmodule.js"></script>
+```
+If a module depends on other MathicallJS modules, these must be loaded first. Dependencies can be found under _Key information_ on a module's wiki page, or at the top of its `.js` file.<br/>
+
+This method **does not** create a global `MATHICALL` object. Instead, loaded modules are available globally:
+```javascript
+std.fract(1.577); //0.577
+```
 
 ## Key information
-- MathicallJS is heavily array-based. 
-- With speed in mind, MathicallJS functions do not validate input or throw errors. Instead, common causes of errors or unexpected behaviour are documented on each module's page. This is still a work in progress.
-- In cases involving arrays, most functions return new arrays.
+- MathicallJS is based heavily on **Array**s and **TypedArray**s.
+    - Includes vectors and matrices.
+    - Original arrays are never modified, unless specified by the user.
+- Errors and debugging:
+    - Each function's known behaviour is documented in its wiki section.
+    - Currently, MathicallJS does not throw custom errors or warnings, or validate input. An implementation of these debug features that maintains speed is in development.
+    - Currently, invalid input that does not cause an error may return unexpected results. 
 
 ## Features
-[Random noise generation (.noise)](Noise-generation.md)<br/>
-[Random number generation (.rand)](Random-numbers.md)<br/>
-[Vectors (.vec)](Vectors.md)<br/>
-[Matrices (.mat)](Matrices.md)<br/>
-[Array and set operations (.set)](Sets-and-arrays.md)<br/>
-[Integer functions (.int)](Integer-functions.md)<br/>
-[Standard module (.std)](Standard-module.md)<br/><br/>
-For planned features, see [Planned features](Planned-features.md).
+- [Random noise generation](Noise-generation)
+- [Random number generation](Random-numbers)
+- [Vectors](Vectors)
+- [Matrices](Matrices)
+- [Array and set operations](Sets-and-arrays)
+- [Integer functions](Integer-functions)
+- [Standard module](Standard-module)
+
+For planned features, see [Planned features](Planned-features).
 
 ## License
-MathicallJS is provided under the MIT license. See [LICENSE](https://github.com/PatGleeson101/MathicallJS/blob/master/LICENSE)
+MathicallJS is provided under the MIT license (See [LICENSE]).
+
 ## Contributing
 There are no guidelines for contributing at this stage. Make a pull request and we'll go from there!
+
 ## Examples
-Currently, the only examples available are those provided on each module's wiki page.
+Basic examples are available on each module's wiki page.
