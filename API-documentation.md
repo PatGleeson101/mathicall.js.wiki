@@ -1,6 +1,8 @@
 # API Documentation
 
-**Make sure you've read the [README](https://github.com/patgleeson101/mathicall.js/blob/master/README.md) for how to call MathicallJS sublibraries and functions**
+**Parts of this documentation are out of date, and are currently being updated.**
+
+**Make sure you've read the [README](https://github.com/patgleeson101/mathicall.js/blob/master/README.md) for how to access MathicallJS functions**
 
 #### Contents
 [Debugging](#debugging)</br>

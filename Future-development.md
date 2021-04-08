@@ -1,129 +1,101 @@
 # Future development
 
-This document describes the work-in-progress features of MathicallJS, as well as proposed features that are likely to appear in future versions.
+This page describes the [work-in-progress](#work-in-progress) features of MathicallJS, as well as [proposed features](#proposed-features) that are likely to appear in future.
 
-#### Contents
-[Work in progress](#work-in-progress)<br/>
-[Proposed features](#proposed-features)<br/>
 
 ## Work in progress
-### General
+#### General
 - Developer guide
-- Full debug implementation
-- Cascading library options
-	- setOutputArrayType(), setOutputFloatArrayType() & setOutputIntArrayType()
+- Full `debug` implementation
+- Full unit tests
+- Update and complete documentation
+- Code cleanup: comments and formatting
+- Provide example in README
 
-### Sublibraries
-#### Array
-- Count occurences in array
-- Union, intersection, difference and symmetric difference of arrays (union(), intersect(), diff(), symdiff())
-- Array sorting
+#### Arrays
+- Intersection, difference and symmetric difference (`intersect()`, `diff()`, `symdiff()`)
+- Sorting
 
-#### Matrix
-- Optimised matrix multiplication for square 2D, 3D & 4D matrices
-- Matrix-vector multiplication, with optimised 2D, 3D & 4D variants.
+#### Matrices
+- Optimised matrix and matrix-vector multiplication for `2x2`, `3x3` and `4x4` matrices
+- Get rows (`rows()`) or columns (`cols()`) of a matrix
 
-#### Complex
-- Full documentation
+#### Random numbers
+- Re-introduce Perlin noise
+- Random mappings
 
-#### Random (temporarily unavailable)
-- Complete transition to _beta-3.0.0_ library structure
-- Support for normal, exponential and binomial distributions
-- Random sphere sampling
-- Support for both random sequences and random mappings
-
-#### Noise (temporarily unavailable)
-- Complete transition of Perlin noise to new library structure
-- n-dimensional Perlin noise
-
-#### Statistics (new)
-- Sum, mean, median & mode
-- Variance and standard deviation
-- Optional frequency input
-- Probability density, cumulative distribution and inverse functions for uniform, normal, and exponential distributions
-
-#### Numerical (new)
-- Approximate given value as a fraction
+#### Statistics
+- Median
 
 ## Proposed features
-### General
-- Better code commenting
-- Code formatting / prettifying
+#### General
+- Unit tests for `debug` mode
 - Availability as an `npm` package
-- Async, GPU and web-worker support, with corresponding cascading library options
-	- Node.js compatability for these features
-- A directory of examples
-- Test suite / benchmark suite
-- Eventual shift of API documentation to GitHub pages site
-- Polyfills where appropriate
+- Async, GPU and web-worker support, with Node.js compatability
+- Examples directory
+- Benchmark testing suite
+- GitHub pages site for API documentation
+- Polyfills
+- Cascading options (e.g. `outputArrayType`, `enableDebug`)
 
-### Sublibraries
-#### Standard
-- Accurate n-th root algorithm
+#### Standard operations
+- Accurate _n_th root algorithm
 
-#### Vector
+#### Vectors
 - Better support for polar form
 - Quaternions
 
-#### Matrix
-- Row reduction (rref)
+#### Matrices
+- Row reduction (`rref`)
 - Determinant for >2D matrices
 - Inversion of >2D matrices
 - Complex matrices
 - Sparse matrices
 - Eigenvalues/vectors
-- Integer powers of matrices ( pow(mat, n) )
-- Cofactor matrix
+- Integer powers of matrices ( `pow(mat, n)` )
+- Cofactors and cofactor matrix
 
-#### Integer
+#### Integers
 - Prime number generation
 - Primality checking
 - Prime factorisations
-- Factor listing
+- Factors
 
-#### Random (temporarily unavailable)
-- Improved range of underlying algorithms for random number generation
-	- Linear & permuted congruential generators, xorshift*
-	- Optional parameter to select specific algorithm
-- Generate sets of random values
-
-#### Noise (temporarily unavailable)
+#### Random numbers
+- Wider range of uniform generators (Xorshift*, permuted congruential, linear congruential, etc.)
+- Bernoulli, binomial, geometric, negative binomial, Poisson and Gaussian distributions
+- Sphere sampling
 - Worley noise
 - OpenSimplex noise
 
-#### Array
+#### Arrays
+- Shuffling
 - Concatenate typed arrays
 - Optimise maximum linear search length
 - Multidimensional arrays
 - Optional parameter in `indexOf` to find last (instead of first) occurrence.
-- Optional parameters for start and stop indices in all array operations
 
-#### Numerical (new)
-- Numerical definite integrals
-- Numerical derivatives
+#### Numerical calculations
+- Definite integrals
 - Iterative equation solving
 - Numerical optimisation
 
-#### Statistics (new)
-- Linear/general regression
-- Coefficient of correlation & determination
+#### Statistics
+- Linear regression
+- Normal, Bernoulli, binomial, geometric, negative binomial, Poisson and Gaussian distributions
 
 #### Signal (new)
 - Fast Fourier transform
 - Array convolution
 
 #### Symbolic (new)
-- Expression evaluation
-- Function creation from expression
+- Expression evaluation to value or function
 - Equation solving
-- Symbolic derivatives
-- Symbolic integrals
-- LaTeX support
-- AsciiMath support
-- Ability to add custom functions to symbolic expression library
+- Derivatives & integrals
+- Support for LaTeX & AsciiMath
 
 #### Colour (new)
-- Conversion between different colour representations
+- Conversion between colour spaces
 
 #### Interpolate (new)
-- Interpolation methods (e.g. bilinear interpolation)
+- Bilinear interpolation
