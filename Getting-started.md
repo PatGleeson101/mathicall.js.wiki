@@ -38,6 +38,8 @@ let newVec = smult(myVec, myNum); //[-2.8, -3.5]
 A more detailed description of the library structure, intended for developers, will be available in the upcoming _Developer guide_.
 
 #### Debugging
+**This feature is incomplete**
+
 As a general rule, debug checks are both invaluable and slow. To provide the benefits of errors and warnings during development without hindering the performance of working code, MathicallJS separates debugging into `debug` mode, used by inserting `debug` at the end of the sublibrary chain. For example, `vector.rect.dot([2, 2], [3, 3])` becomes `vector.rect.debug.dot([2, 2], [3, 3])`.
 
 `debug` calls the original function with additional checks for invalid input or output, and throws an error or warning if needed. When used outside of debug mode, MathicallJS functions will assume that they are being used correctly. Invalid input will cause _undefined_ behaviour, which may mean throwing an error, breaking silently, or even working fine. When used in `debug` mode, this invalid input is handled properly.
