@@ -20,10 +20,6 @@ This page describes the [work-in-progress](#work-in-progress) features of Mathic
 - Optimised matrix and matrix-vector multiplication for `2x2`, `3x3` and `4x4` matrices
 - Get rows (`rows()`) or columns (`cols()`) of a matrix
 
-#### Random numbers
-- Re-introduce Perlin noise
-- Random mappings
-
 #### Statistics
 - Median
 
